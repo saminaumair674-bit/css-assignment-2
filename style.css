@@ -1,0 +1,42 @@
+body{
+    background-image: url(https://pluviophile.net/wp-content/uploads/cloudy-weather-wallpaper.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.weather{
+    text-align: center;
+    font-family: Blackadder ITC;
+    font-size: 40px;
+    color: navy;
+}
+.weathericon{
+    width: 36px;
+    height: 36px;
+}
+marquee{
+    color: navy;
+}
+table{
+    width: 400px;
+}
+th,td{
+      padding: 6px 9px 6px 9px;
+}
+th{
+    color: rgb(8, 78, 75);
+}
+.day{
+    color: navy;
+}
+.weatherforcast :hover{
+     background-color: lightblue;
+     transform: scale(1.5);
+     transition: 1.5s;
+}
+.button{
+  text-align: center;
+  margin-top: 20px;
+}
+.button :hover{
+  background-color: #00569e;
+}
